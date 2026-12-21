@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafc">
+  <meta name="description" content="Bilal Razzaq — Laboratory Coordinator at LUMS and founder of AJK Traders, working across laboratory operations, IT infrastructure, and security solutions in Lahore, Pakistan.">
+  <title>Bilal Razzaq | Laboratory Operations &amp; IT Infrastructure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f8fafc;
+      --surface: #fff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --line: #e2e8f0;
+      --accent: #2563eb;
+      --accent-dark: #1d4ed8;
+      --steel: #1e293b;
+      --tint: #eff6ff;
+      --radius: 16px;
+      --shadow: 0 10px 35px rgb(15 23 42 / 5%);
+      --content: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    button { font: inherit; }
+    .container { width: min(var(--content), calc(100% - 40px)); margin-inline: auto; }
+    .skip-link {
+      position: fixed;
+      z-index: 20;
+      top: 8px;
+      left: 8px;
+      padding: 10px 14px;
+      transform: translateY(-150%);
+      border-radius: 8px;
+      background: var(--ink);
+      color: white;
+    }
+    .skip-link:focus { transform: translateY(0); }
+
+    .site-header {
+      position: sticky;
+      z-index: 10;
+      top: 0;
+      border-bottom: 1px solid rgb(226 232 240 / 80%);
+      background: rgb(248 250 252 / 94%);
+      backdrop-filter: blur(14px);
+    }
+    .nav-wrap { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand {
+      color: var(--ink);
+      font-family: Manrope, sans-serif;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -.04em;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; align-items: center; gap: 27px; padding: 0; margin: 0; list-style: none; }
+    .nav-links a {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color .18s ease;
+    }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--accent); }
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: white;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .menu-toggle svg { width: 20px; height: 20px; }
+
+    .hero { padding: 90px 0 76px; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; align-items: center; gap: 72px; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 20px;
+      color: var(--accent-dark);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { width: 22px; height: 1px; background: currentColor; content: ""; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { font-family: Manrope, sans-serif; }
+    h1 {
+      max-width: 720px;
+      margin-bottom: 14px;
+      font-size: clamp(42px, 6vw, 68px);
+      font-weight: 800;
+      letter-spacing: -.065em;
+      line-height: 1.08;
+    }
+    .hero-role { margin-bottom: 22px; color: var(--steel); font-size: clamp(17px, 2vw, 20px); font-weight: 600; line-height: 1.5; }
+    .hero-copy { max-width: 680px; margin-bottom: 30px; color: var(--muted); font-size: 16px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button {
+      display: inline-flex;
+      min-height: 46px;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 0 18px;
+      border: 1px solid transparent;
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .18s ease, border-color .18s ease, transform .18s ease;
+    }
+    .button:hover { transform: translateY(-1px); }
+    .button-primary { background: var(--steel); color: white; }
+    .button-primary:hover { background: #334155; }
+    .button-secondary { border-color: #cbd5e1; background: transparent; color: var(--ink); }
+    .button-secondary:hover { border-color: #94a3b8; background: white; }
+    .button svg { width: 16px; height: 16px; }
+
+    .hero-card {
+      position: relative;
+      overflow: hidden;
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+    .hero-card::before {
+      position: absolute;
+      top: -50px;
+      right: -48px;
+      width: 150px;
+      height: 150px;
+      border: 1px solid #dbeafe;
+      border-radius: 50%;
+      box-shadow: 0 0 0 18px #f8fafc, 0 0 0 19px #eaf1fb;
+      content: "";
+    }
+    .monogram {
+      position: relative;
+      display: grid;
+      width: 76px;
+      height: 76px;
+      place-items: center;
+      margin-bottom: 38px;
+      border-radius: 18px;
+      background: #eff6ff;
+      color: var(--accent-dark);
+      font-family: Manrope, sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -.05em;
+    }
+    .hero-card-label { margin-bottom: 5px; color: var(--subtle); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .hero-card-title { margin-bottom: 16px; font-family: Manrope, sans-serif; font-size: 19px; font-weight: 800; letter-spacing: -.03em; }
+    .hero-card p:last-child { margin-bottom: 0; color: var(--muted); font-size: 14px; }
+    .availability { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; color: #166534; font-size: 12px; font-weight: 700; }
+    .availability::before { width: 7px; height: 7px; border-radius: 50%; background: #22c55e; content: ""; }
+
+    .section { padding: 76px 0; }
+    .section-white { border-block: 1px solid #edf1f5; background: var(--surface); }
+    .section-heading { max-width: 650px; margin-bottom: 34px; }
+    .section-kicker { margin-bottom: 10px; color: var(--accent-dark); font-size: 11px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    h2 { margin-bottom: 12px; font-size: clamp(29px, 4vw, 38px); font-weight: 800; letter-spacing: -.055em; line-height: 1.2; }
+    .section-intro { margin-bottom: 0; color: var(--muted); }
+    .about-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: start; }
+    .about-copy p { margin-bottom: 16px; color: var(--muted); }
+    .about-copy p:last-child { margin-bottom: 0; }
+    .highlights { display: grid; gap: 12px; }
+    .highlight {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 13px;
+      align-items: center;
+      padding: 15px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+    }
+    .highlight-icon { display: grid; width: 36px; height: 36px; place-items: center; border-radius: 9px; background: var(--tint); color: var(--accent-dark); }
+    .highlight-icon svg { width: 17px; height: 17px; }
+    .highlight-label { display: block; color: var(--subtle); font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .highlight-value { display: block; color: var(--steel); font-size: 13px; font-weight: 600; line-height: 1.5; }
+
+    .experience-list { display: grid; gap: 16px; }
+    .experience-card, .project-card, .skill-group {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: white;
+      box-shadow: 0 4px 14px rgb(15 23 42 / 2%);
+    }
+    .experience-card { display: grid; grid-template-columns: 220px 1fr; gap: 30px; padding: 25px 27px; }
+    .experience-meta { padding-right: 20px; border-right: 1px solid var(--line); }
+    .experience-meta strong { display: block; margin-bottom: 5px; font-family: Manrope, sans-serif; font-size: 14px; font-weight: 800; line-height: 1.5; }
+    .experience-meta span { color: var(--subtle); font-size: 13px; }
+    .experience-content h3 { margin-bottom: 8px; font-size: 16px; font-weight: 800; letter-spacing: -.02em; }
+    .experience-content p { margin-bottom: 10px; color: var(--muted); font-size: 14px; }
+    .experience-content p:last-child { margin-bottom: 0; }
+    .platforms { color: var(--subtle) !important; font-size: 13px !important; }
+    .platforms strong { color: var(--steel); }
+
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .project-card { min-height: 222px; padding: 24px; transition: transform .18s ease, box-shadow .18s ease; }
+    .project-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .project-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 23px; }
+    .project-index { color: #94a3b8; font-family: Manrope, sans-serif; font-size: 12px; font-weight: 800; letter-spacing: .08em; }
+    .project-mark { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 9px; background: var(--tint); color: var(--accent-dark); }
+    .project-mark svg { width: 17px; height: 17px; }
+    .project-card h3 { margin-bottom: 9px; font-size: 17px; font-weight: 800; letter-spacing: -.035em; line-height: 1.4; }
+    .project-card p { margin-bottom: 0; color: var(--muted); font-size: 14px; }
+
+    .skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .skill-group { padding: 22px; }
+    .skill-group h3 { margin-bottom: 16px; font-size: 15px; font-weight: 800; letter-spacing: -.02em; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge { padding: 6px 10px; border: 1px solid #e2e8f0; border-radius: 7px; background: #f8fafc; color: var(--muted); font-size: 12px; font-weight: 600; line-height: 1.4; }
+
+    .contact-section { padding: 76px 0 64px; background: var(--steel); color: white; }
+    .contact-grid { display: grid; grid-template-columns: 1fr .85fr; gap: 70px; align-items: center; }
+    .contact-section .section-kicker { color: #93c5fd; }
+    .contact-section h2 { max-width: 470px; }
+    .contact-copy { max-width: 470px; margin-bottom: 0; color: #cbd5e1; }
+    .contact-list { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 22px; }
+    .contact-item { display: flex; align-items: flex-start; gap: 12px; min-width: 0; }
+    .contact-item svg { flex: 0 0 18px; width: 18px; height: 18px; margin-top: 4px; color: #93c5fd; }
+    .contact-item span { display: block; margin-bottom: 3px; color: #94a3b8; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .contact-item a, .contact-item strong { color: white; font-size: 13px; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+    .contact-item a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .social-links { display: flex; gap: 10px; margin-top: 25px; }
+    .social-links a { display: inline-flex; min-height: 38px; align-items: center; gap: 8px; padding: 0 12px; border: 1px solid #475569; border-radius: 8px; color: white; font-size: 12px; font-weight: 600; text-decoration: none; }
+    .social-links a:hover { background: #334155; }
+    .social-links svg { width: 15px; height: 15px; }
+    .footer { padding: 20px 0; background: #172235; color: #94a3b8; font-size: 12px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 16px; }
+    .footer p { margin: 0; }
+    .footer a { color: #cbd5e1; text-decoration: none; }
+    .footer a:hover { color: white; }
+
+    :focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
+    @media (max-width: 850px) {
+      .nav-links { gap: 16px; }
+      .hero-grid { grid-template-columns: minmax(0, 1fr) 250px; gap: 35px; }
+      .about-grid { gap: 32px; }
+      .skills-grid { grid-template-columns: 1fr 1fr; }
+      .contact-grid { gap: 40px; }
+    }
+    @media (max-width: 680px) {
+      .container { width: min(var(--content), calc(100% - 36px)); }
+      .nav-wrap { min-height: 66px; }
+      .menu-toggle { display: inline-flex; }
+      .nav-links {
+        position: absolute;
+        top: calc(100% + 1px);
+        right: 0;
+        left: 0;
+        display: none;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 18px 14px;
+        border-bottom: 1px solid var(--line);
+        background: var(--page);
+      }
+      .nav-links.is-open { display: flex; flex-direction: column; }
+      .nav-links a { display: block; padding: 11px 2px; }
+      .hero { padding: 63px 0 58px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 30px; }
+      .hero-card { max-width: 440px; }
+      .monogram { margin-bottom: 26px; }
+      .section { padding: 58px 0; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 28px; }
+      .experience-card { grid-template-columns: 1fr; gap: 13px; padding: 21px; }
+      .experience-meta { padding: 0 0 12px; border-right: 0; border-bottom: 1px solid var(--line); }
+      .project-grid { grid-template-columns: 1fr; }
+      .project-card { min-height: auto; }
+      .contact-list { gap: 18px 13px; }
+    }
+    @media (max-width: 420px) {
+      .skills-grid { grid-template-columns: 1fr; }
+      .contact-list { grid-template-columns: 1fr; }
+      .footer-inner { flex-direction: column; }
+      .actions .button { flex: 1 1 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Bilal Razzaq, home">Bilal <span>Razzaq</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"></path>
+        </svg>
+      </button>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="primary-navigation">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#business">Business</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Laboratory operations · IT infrastructure</p>
+          <h1 id="hero-title">Bilal Razzaq</h1>
+          <p class="hero-role">Laboratory Coordinator at LUMS <span aria-hidden="true">|</span> Founder, AJK Traders <span aria-hidden="true">|</span> IT Infrastructure &amp; Operations</p>
+          <p class="hero-copy">Bridging high-precision scientific laboratory administration at Central Lab (SBASSE, LUMS) with practical IT infrastructure, networking, and security solutions through AJK Traders in Lahore.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#projects">
+              View My Work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg>
+            </a>
+            <a class="button button-secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Professional profile summary">
+          <!-- To add a profile photo, replace this initials mark with: <img class="profile-photo" src="profile.jpg" alt="Bilal Razzaq"> -->
+          <div class="monogram" aria-hidden="true">BR</div>
+          <p class="hero-card-label">Based in Lahore, Pakistan</p>
+          <p class="hero-card-title">Operations-minded. Solutions-focused.</p>
+          <p>Connecting people, processes, and technology across research facilities and growing businesses.</p>
+          <span class="availability">Open to collaborations &amp; projects</span>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-white" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <div class="section-heading">
+            <p class="section-kicker">About me</p>
+            <h2 id="about-title">Reliable operations, thoughtful execution.</h2>
+          </div>
+          <p>I work at the intersection of scientific research operations and practical technology. At Central Lab, SBASSE, LUMS, I support the day-to-day administration of advanced instrumentation, coordinate workflows, maintain technical and sample records, and contribute to instrument service commercialization.</p>
+          <p>Alongside my university role, I run AJK Traders, a Lahore-based B2B IT and security solutions company. We help organizations build dependable infrastructure—from CCTV and access control to structured cabling, networking, and ongoing IT support.</p>
+        </div>
+        <div class="highlights" aria-label="Quick highlights">
+          <div class="highlight">
+            <span class="highlight-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
+            <span><span class="highlight-label">Location</span><span class="highlight-value">Lahore, Pakistan</span></span>
+          </div>
+          <div class="highlight">
+            <span class="highlight-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19V5m0 14h16M8 15l3-4 3 2 5-7"></path></svg></span>
+            <span><span class="highlight-label">Focus</span><span class="highlight-value">Lab Admin &amp; IT Infrastructure</span></span>
+          </div>
+          <div class="highlight">
+            <span class="highlight-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"></circle><path d="M8 12.5 10.5 15 16 9"></path></svg></span>
+            <span><span class="highlight-label">Status</span><span class="highlight-value">Open to Collaborations &amp; Projects</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Experience</p>
+          <h2 id="experience-title">Work built on trust and detail.</h2>
+          <p class="section-intro">Coordinating specialized research environments and delivering dependable technology solutions.</p>
+        </div>
+        <div class="experience-list">
+          <article class="experience-card">
+            <div class="experience-meta">
+              <strong>Coordinator</strong>
+              <span>Central Lab, SBASSE, LUMS<br>Lahore, Pakistan</span>
+            </div>
+            <div class="experience-content">
+              <h3>Laboratory operations &amp; administration</h3>
+              <p>Managing laboratory administration, operational workflows, equipment scheduling, facility reporting, and instrument commercialization.</p>
+              <p class="platforms"><strong>Technical documentation and sample records:</strong> SEM, XRD, Photolithography, Surface Profilometry, PVD, AFM, NMR, ICP-OES, and VSM.</p>
+            </div>
+          </article>
+          <article class="experience-card" id="business">
+            <div class="experience-meta">
+              <strong>Founder &amp; Operator</strong>
+              <span>AJK Traders<br>DHA, Lahore</span>
+            </div>
+            <div class="experience-content">
+              <h3>IT &amp; security solutions</h3>
+              <p>Leading a B2B solutions company delivering CCTV surveillance, biometric attendance and access control, structured cabling, networking, Wi-Fi, commercial sound systems, and IT support.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Selected work</p>
+          <h2 id="projects-title">Featured projects &amp; initiatives.</h2>
+          <p class="section-intro">Practical improvements to reporting, research workflows, and business operations.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">01 / REPORTING</span><span class="project-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19V5m0 14h16M8 15l3-4 3 2 5-7"></path></svg></span></div>
+            <h3>Central Lab Revenue &amp; Sample Reporting</h3>
+            <p>Compiled and verified multi-instrument sample and external revenue tracking across 9 analytical platforms using Excel and Power BI.</p>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">02 / CLEANROOM</span><span class="project-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20h16M6 20V8l6-4 6 4v12M9 11h6m-6 4h6"></path></svg></span></div>
+            <h3>Photolithography Cleanroom Air Shower &amp; SOPs</h3>
+            <p>Managed procurement and installation of a cleanroom air shower and prepared Standard Operating Procedure documentation at LUMS.</p>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">03 / INSTRUMENT SERVICES</span><span class="project-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l3 2m4.5-9.5 1-1"></path></svg></span></div>
+            <h3>AFM/MFM Commercialization</h3>
+            <p>Supported service commercialization and workflow setup for AFM/MFM under Scientific Grant G-089.</p>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-index">04 / BUSINESS SYSTEMS</span><span class="project-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="5" width="16" height="14" rx="2"></rect><path d="M4 9h16m-11 4h2m2 0h3m-8 3h4"></path></svg></span></div>
+            <h3>AJK Traders Digital Presence &amp; Lead Automation</h3>
+            <p>Built the company website and introduced structured daily lead-tracking and quotation workflows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Capabilities</p>
+          <h2 id="skills-title">Skills &amp; tools.</h2>
+          <p class="section-intro">A practical mix of infrastructure, data, and operational experience.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>IT &amp; Infrastructure</h3>
+            <div class="badges">
+              <span class="badge">Networking</span><span class="badge">Structured Cabling</span><span class="badge">CCTV Surveillance</span><span class="badge">Biometric Access Control</span><span class="badge">Windows &amp; IT Support</span><span class="badge">CCNA Fundamentals</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Data &amp; Office</h3>
+            <div class="badges">
+              <span class="badge">Microsoft Excel</span><span class="badge">Power BI</span><span class="badge">Word</span><span class="badge">PowerPoint</span><span class="badge">Facility Reporting</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Operations &amp; Security</h3>
+            <div class="badges">
+              <span class="badge">Laboratory Administration</span><span class="badge">ISO/IEC 27001 Fundamentals</span><span class="badge">NIST RMF Fundamentals</span><span class="badge">Vendor &amp; Client Management</span><span class="badge">Cleanroom SOPs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-kicker">Get in touch</p>
+          <h2 id="contact-title">Let’s make your next project work better.</h2>
+          <p class="contact-copy">For collaborations, laboratory operations, or IT and security solutions in Lahore, get in touch.</p>
+          <!-- Replace the profile URLs below with your actual GitHub and LinkedIn profiles. -->
+          <div class="social-links">
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (replace yourusername)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.26 3.64 1.58.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.04-1.14 3.04-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.76 1.02.76 2.06v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"></path></svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/yourusername/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (replace yourusername)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.35V8.98h3.42v1.57h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.26 2.37 4.26 5.45v6.3ZM5.34 7.42a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12Zm1.78 13.03H3.56V8.98h3.56v11.47ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.44c.98 0 1.79-.77 1.79-1.72V1.72C24 .77 23.2 0 22.22 0Z"></path></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+        <div class="contact-list">
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+            <div><span>Email</span><a href="mailto:tradersajk@gmail.com">tradersajk@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 3h3l2 5-2 1.5a15 15 0 0 0 4.5 4.5L16 12l5 2v3c0 1.1-.9 2-2 2C10.7 19 5 13.3 5 5c0-1.1.9-2 2-2Z"></path></svg>
+            <div><span>Phone</span><a href="tel:+923044079954">+92 304 4079954</a></div>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+            <div><span>Location</span><strong>Lahore, Pakistan</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Bilal Razzaq. All rights reserved.</p>
+      <p><a href="#home">Back to top ↑</a></p>
+    </div>
+  </footer>
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector("#primary-navigation");
+
+    function closeMenu() {
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Open navigation menu");
+      navigation.classList.remove("is-open");
+    }
+
+    menuButton.addEventListener("click", () => {
+      const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!isExpanded));
+      menuButton.setAttribute("aria-label", isExpanded ? "Open navigation menu" : "Close navigation menu");
+      navigation.classList.toggle("is-open", !isExpanded);
+    });
+
+    navigation.addEventListener("click", (event) => {
+      if (event.target.closest("a")) closeMenu();
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") {
+        closeMenu();
+        menuButton.focus();
+      }
+    });
+  </script>
+</body>
+</html>
